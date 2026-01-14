@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSGVO Scanner - Iframe Integration Beispiel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #f5f5f5;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        header h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            color: #666;
+        }
+        
+        .scanner-container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        iframe {
+            display: block;
+            width: 100%;
+            height: 900px;
+            border: none;
+        }
+        
+        .info-box {
+            background: #e3f2fd;
+            border: 1px solid #90caf9;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        .info-box h3 {
+            color: #1565c0;
+            margin-bottom: 10px;
+        }
+        
+        .info-box pre {
+            background: #263238;
+            color: #aed581;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-size: 14px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DSGVO Website Scanner</h1>
+            <p>Eingebunden per iframe auf Ihrer Website</p>
+        </header>
+        
+        <div class="scanner-container">
+            <!-- 
+                Ersetzen Sie die URL durch Ihre eigene Scanner-Installation
+                z.B.: https://scanner.ihre-domain.de
+            -->
+            <iframe 
+                src="http://localhost:3000" 
+                title="DSGVO Scanner"
+                loading="lazy"
+            ></iframe>
+        </div>
+        
+        <div class="info-box">
+            <h3>📋 Integrations-Code</h3>
+            <p style="margin-bottom: 15px;">Kopieren Sie diesen Code, um den Scanner in Ihre Website einzubinden:</p>
+            <pre><code>&lt;iframe 
+  src="https://ihre-scanner-url.de" 
+  width="100%" 
+  height="900" 
+  frameborder="0"
+  title="DSGVO Scanner"
+  style="border: none; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);"
+&gt;&lt;/iframe&gt;</code></pre>
+        </div>
+        
+        <footer>
+            <p>DSGVO Scanner &copy; 2024 - Prüfen Sie Websites auf DSGVO-Konformität</p>
+        </footer>
+    </div>
+</body>
+</html>
