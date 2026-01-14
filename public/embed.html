@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DSGVO-Scanner Widget</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <style>
+      body { background: transparent; }
+      .shell { max-width: 980px; padding: 18px; }
+      .top { padding: 0; border: 0; }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="top">
+        <div class="top-left">
+          <div class="mark">DSGVO</div>
+          <div>
+            <div class="title">Scanner Widget</div>
+            <div class="subtitle">Für Einbindung per iframe</div>
+          </div>
+        </div>
+      </header>
+
+      <section class="card">
+        <form id="scanForm" class="form">
+          <label class="label" for="url">Website</label>
+          <div class="row">
+            <input id="url" name="url" type="url" placeholder="https://beispiel.de" required />
+            <button id="scanBtn" type="submit">Scan starten</button>
+          </div>
+          <div id="error" class="error" hidden></div>
+          <div id="progress" class="progress" hidden>
+            <div class="spinner"></div>
+            <div>Scan läuft…</div>
+          </div>
+          <div class="muted tiny">
+            Hinweis: Technische Heuristik, keine Rechtsberatung.
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Ergebnis</h2>
+        <p class="muted">
+          Nach Abschluss öffnet sich der Report in einem neuen Tab.
+        </p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
+
