@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Website DSGVO Scanner</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="top">
+        <div class="top-left">
+          <div class="mark">DSGVO</div>
+          <div>
+            <div class="title">Website DSGVO Scanner</div>
+            <div class="subtitle">Technische Analyse • Report & PDF • iframe-Widget</div>
+          </div>
+        </div>
+        <div class="top-right">
+          <a class="link" href="/embed" target="_blank" rel="noopener">Embed-Widget öffnen</a>
+        </div>
+      </header>
+
+      <section class="card">
+        <h1>Website scannen</h1>
+        <p class="muted">
+          Wichtig: Das Tool trifft <b>keine</b> juristischen Aussagen. Es zeigt nur technisch beobachtbare Signale und formuliert „prüfen“-Hinweise.
+        </p>
+
+        <form id="scanForm" class="form">
+          <label class="label" for="url">URL (mit http:// oder https://)</label>
+          <div class="row">
+            <input id="url" name="url" type="url" placeholder="https://beispiel.de" required />
+            <button id="scanBtn" type="submit">Scannen</button>
+          </div>
+          <div id="error" class="error" hidden></div>
+          <div id="progress" class="progress" hidden>
+            <div class="spinner"></div>
+            <div>Scan läuft… (kann je nach Website ~10–60 Sekunden dauern)</div>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>So bindest du es per iframe ein</h2>
+        <div class="code">
+          <code>&lt;iframe src="https://DEINE-DOMAIN/embed" style="width:100%;height:760px;border:0"&gt;&lt;/iframe&gt;</code>
+        </div>
+        <p class="muted">
+          Das Widget kommuniziert nur mit diesem Server (Scan-API). Die Analyse erfolgt serverseitig.
+        </p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+
